@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: skinid-api
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: API_TOKEN
+        sync: false   # you type the value in the Render dashboard
